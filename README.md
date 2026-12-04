@@ -9,8 +9,6 @@ This repository is created for our team to collaborate, share code, and work tog
 
 **GitHub Repository:** [Click Here to Join](https://github.com/Unsolida/ITPM)
 
-> Replace the URL above with your actual GitHub repository link.
-
 ## How to Join the Project
 
 ### Step 1: Open the Repository
