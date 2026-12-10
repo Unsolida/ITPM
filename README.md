@@ -1,5 +1,5 @@
 
-# Project Name
+# Information Technology Project Management
 
 Welcome to our GitHub project!
 
